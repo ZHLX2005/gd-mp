@@ -1,0 +1,19 @@
+# Godot 4 import cache and local editor state
+.godot/
+*.import
+*.tmp
+
+# Local unpacked export directories (the packaged release/*.zip archives are tracked)
+release/linux/
+release/windows/
+release/web/
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
